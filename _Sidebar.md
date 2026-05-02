@@ -1,7 +1,7 @@
 - Home page
 - Rules
   - Text format
-    - Outline
+    - [Outline](Outline)
 - Psychology
   - Productivity
     - [Plan](План%20и%20планирование)
